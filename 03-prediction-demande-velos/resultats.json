@@ -1,0 +1,17 @@
+{
+  "reference": {
+    "mae": 33.4,
+    "mae_pct_demande_moyenne": 28.5,
+    "biais": -1.0
+  },
+  "sans_meteo": {
+    "mae": 23.9,
+    "mae_pct_demande_moyenne": 20.4,
+    "biais": 0.1
+  },
+  "modele": {
+    "mae": 18.3,
+    "mae_pct_demande_moyenne": 15.6,
+    "biais": -1.6
+  }
+}
